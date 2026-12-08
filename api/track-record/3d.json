@@ -41,20 +41,20 @@
   "by_market": [],
   "daily_results": [
     {
-      "date": "2026-12-03",
-      "wins": 0,
-      "losses": 0
-    },
-    {
-      "date": "2026-12-04",
-      "wins": 0,
-      "losses": 0
-    },
-    {
       "date": "2026-12-05",
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "date": "2026-12-06",
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "date": "2026-12-07",
       "wins": 0,
       "losses": 0
     }
   ],
-  "generated_at": "2026-12-06T20:03:22Z"
+  "generated_at": "2026-12-08T01:34:15Z"
 }

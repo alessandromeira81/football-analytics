@@ -41,16 +41,6 @@
   "by_market": [],
   "daily_results": [
     {
-      "date": "2026-11-08",
-      "wins": 0,
-      "losses": 0
-    },
-    {
-      "date": "2026-11-09",
-      "wins": 0,
-      "losses": 0
-    },
-    {
       "date": "2026-11-10",
       "wins": 0,
       "losses": 0
@@ -189,7 +179,17 @@
       "date": "2026-12-07",
       "wins": 0,
       "losses": 0
+    },
+    {
+      "date": "2026-12-08",
+      "wins": 0,
+      "losses": 0
+    },
+    {
+      "date": "2026-12-09",
+      "wins": 0,
+      "losses": 0
     }
   ],
-  "generated_at": "2026-12-08T23:18:52Z"
+  "generated_at": "2026-12-10T02:39:16Z"
 }

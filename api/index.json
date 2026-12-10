@@ -3,7 +3,7 @@
   "base_url": "https://cdn.jsdelivr.net/gh/alessandromeira81/football-analytics@main/api",
   "cors": "open (Access-Control-Allow-Origin: *)",
   "auth": "none",
-  "updated_at": "2026-12-08T23:18:52Z",
+  "updated_at": "2026-12-10T02:39:16Z",
   "endpoints": [
     {
       "name": "daily-picks",

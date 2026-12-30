@@ -1,8 +1,8 @@
 {
-  "from_date": "2026-12-29",
-  "to_date": "2027-01-04",
+  "from_date": "2026-12-30",
+  "to_date": "2027-01-05",
   "days": 7,
-  "generated_at": "2026-12-29T19:46:48Z",
+  "generated_at": "2026-12-30T19:13:13Z",
   "min_prob": 90,
   "count": 0,
   "picks": []
